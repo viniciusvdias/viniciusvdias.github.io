@@ -1,117 +1,122 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Database on Vinícius Dias</title>
-    <link>https://viniciusvdias.github.io/tags/database/</link>
-    <description>Recent content in Database on Vinícius Dias</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://viniciusvdias.github.io/tags/database/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/volpini2026energymultilayer/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/volpini2026energymultilayer/</guid>
-      <description>Nestor Volpini, Vinicius Dias, and Dorgival Guedes. &lt;em&gt;A Multi-Layered Analysis of Energy Consumption in Spark&lt;/em&gt;. Concurrency and Computation: Practice and Experience 38, no. 3 (CCPE&#39;2026). &lt;a href=&#34;https://viniciusvdias.github.io/publications/volpini2026energymultilayer.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1002/cpe.70565&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/carvalho2025vnscsop/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/carvalho2025vnscsop/</guid>
-      <description>Diogo Carvalho, Mayron Moreira, Vinícius Dias. &lt;em&gt;An Experimental Study of Variable Neighborhood Search for General-Purpose Subgraph Optimization in Parallel Systems&lt;/em&gt;. XXVI Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD&#39;25). &lt;a href=&#34;https://viniciusvdias.github.io/publications/carvalho2025vnscsop.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.5753/sscad.2025.15847&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/dcc-ufla-graph-mining/fractal/tree/sscad2025&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/ferraz2024dumato/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/ferraz2024dumato/</guid>
-      <description>Samuel Ferraz, Vinícius Dias, Carlos H. C. Teixeira, Srinivasan Parthasarathy, George Teodoro, Wagner Meira Jr. (2024). &lt;em&gt;DuMato: An eﬃcient warp-centric subgraph enumeration system for GPU&lt;/em&gt;. Journal of Parallel and Distributed Computing (JPDC&#39;24). &lt;a href=&#34;https://viniciusvdias.github.io/publications/ferraz2024dumato.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1016/j.jpdc.2024.104903&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/samuelbferraz/DuMato&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/volpini2024energiabigdata/</link>
-      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/volpini2024energiabigdata/</guid>
-      <description>Nestor D. O. Volpini, Vinicius Dias, Dorgival Guedes. &lt;em&gt;Uma Análise Multicamadas do Consumo de Energia em Cargas Big Data&lt;/em&gt;. XXV Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD&#39;24). &lt;a href=&#34;https://viniciusvdias.github.io/publications/volpini2024energiabigdata.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.5753/sscad.2024.244769&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/dias2023gpmconsolidation/</link>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/dias2023gpmconsolidation/</guid>
-      <description>&lt;strong&gt;[best paper nomination]&lt;/strong&gt; Vinicius Dias, Samuel Ferraz, Aditya Vadlamani, Mahdi Erfanian, Carlos H. C. Teixeira, Dorgival Guedes, Wagner Meira Jr., Srinivasan Parthasarathy (2023). &lt;em&gt;Graph Pattern Mining Paradigms: Consolidation and Renewed Bearing&lt;/em&gt;. 2023 IEEE 30th International Conference on High Performance Computing, Data, and Analytics (HiPC&#39;23). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2023gpmconsolidation.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/HiPC58850.2023.00040&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/dccspeed/fractal/tree/hipc2023&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/ferraz2022dumato/</link>
-      <pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/ferraz2022dumato/</guid>
-      <description>Samuel Ferraz, Vinícius Dias, Carlos H. C. Teixeira, George Teodoro, Wagner Meira Jr. (2022). &lt;em&gt;Efficient Strategies for Graph Pattern Mining Algorithms on GPUs&lt;/em&gt;. 2022 IEEE 34th International Symposium on Computer Architecture and High Performance Computing (SBAC-PAD&#39;22). &lt;a href=&#34;https://viniciusvdias.github.io/publications/ferraz2022dumato.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/SBAC-PAD55451.2022.00022&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/samuelbferraz/DuMato&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/dias2019fractal/</link>
-      <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/dias2019fractal/</guid>
-      <description>Vinicius Dias, Carlos H. C. Teixeira, Dorgival Guedes, Wagner Meira Jr., Srinivasan Parthasarathy (2019). Fractal: A General-Purpose Graph Pattern Mining System. Proceedings of the 2019 International Conference on Management of Data (SIGMOD&#39;19). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2019fractal.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1145/3299869.3319875&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/dccspeed/fractal/tree/sigmod2019&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/dias2018janus/</link>
-      <pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/dias2018janus/</guid>
-      <description>Vinicius Dias, Wagner Meira, Dorgival Guedes (2018). Janus: Diagnostics and reconfiguration of data parallel programs. Journal of Parallel and Distributed Computing. &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2018janus.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1016/j.jpdc.2018.02.030&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/viniciusvdias/janus&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/eslam2017arabesquedemo/</link>
-      <pubDate>Sun, 01 Jan 2017 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/eslam2017arabesquedemo/</guid>
-      <description>Eslam Hussein, Abdurrahman Ghanem, Vinicius Dias, Carlos H.C. Teixeira, Ghadeer AbuOda, Marco Serafini, Georgos Siganos, Gianmarco De Francisci Morales, Ashraf Aboulnaga, Mohammed Zaki (2017). Graph Data Mining with Arabesque. Proceedings of the 2017 ACM International Conference on Management of Data (SIGMOD&#39;17). &lt;a href=&#34;https://viniciusvdias.github.io/publications/eslam2017arabesquedemo.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1145/3035918.3058742&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/qcri/Arabesque&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/dias2016diagnosingperformance/</link>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/dias2016diagnosingperformance/</guid>
-      <description>Vinicius Dias, Rubens Moreira, Wagner Meira Jr., Dorgival Guedes (2016). Diagnosing Performance Bottlenecks in Massive Data Parallel Programs. 2016 16th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid&#39;16). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2016diagnosingperformance.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/CCGrid.2016.81&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/viniciusvdias/janus&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/dias2016dynamicreconf/</link>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/dias2016dynamicreconf/</guid>
-      <description>Vinicius Dias, Wagner Meira, Dorgival Guedes (2016). Dynamic Reconfiguration of Data Parallel Programs. 2016 28th International Symposium on Computer Architecture and High Performance Computing (SBAC-PAD&#39;16). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2016dynamicreconf.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/SBAC-PAD.2016.32&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/viniciusvdias/janus&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/lascasas2016bigdatasecurity/</link>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/lascasas2016bigdatasecurity/</guid>
-      <description>P. H. B. Las-Casas, V. S. Dias, W. Meira, D. Guedes (2016). A Big Data Architecture for Security Data and Its Application to Phishing Characterization. 2016 IEEE 2nd International Conference on Big Data Security on Cloud (BigDataSecurity&#39;16). &lt;a href=&#34;https://viniciusvdias.github.io/publications/lascasas2016bigdatasecurity.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/BigDataSecurity-HPSC-IDS.2016.44&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/ribeiro2016preferencequeries/</link>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/ribeiro2016preferencequeries/</guid>
-      <description>Marcos Roberto Ribeiro, Fabíola Souza F. Pereira, Vinícius Vitor S. Dias (2016). Efficient Algorithms for Processing Preference Queries. Proceedings of the 31st Annual ACM Symposium on Applied Computing. &lt;a href=&#34;https://viniciusvdias.github.io/publications/ribeiro2016preferencequeries.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1145/2851613.2851659&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/rocha2016watershedng/</link>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/rocha2016watershedng/</guid>
-      <description>Rodrigo Rocha, Bruno Hott, Vinícius Dias, Renato Ferreira, Wagner Meira, Dorgival Guedes (2016). Watershed-ng: an extensible distributed stream processing framework. Concurrency and Computation: Practice and Experience. &lt;a href=&#34;https://viniciusvdias.github.io/publications/rocha2016watershedng.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1002/cpe.3779&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://viniciusvdias.github.io/publications/lascasas2014hadoopmail/</link>
-      <pubDate>Wed, 01 Jan 2014 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/publications/lascasas2014hadoopmail/</guid>
-      <description>Pedro H. B. Las-Casas, Vinicius Dias, Renato Ferreira, Wagner Meira Jr., Dorgival Guedes (2014). A Hadoop Extension to Process Mail Folders and its Application to a Spam Dataset. 2014 International Symposium on Computer Architecture and High Performance Computing Workshop. &lt;a href=&#34;https://viniciusvdias.github.io/publications/lascasas2014hadoopmail.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/SBAC-PADW.2014.25&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Database on Vinícius Dias</title>
+		<link>https://viniciusvdias.github.io/tags/database/</link>
+		<description>Recent content in Database on Vinícius Dias</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://viniciusvdias.github.io/tags/database/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/volpini2026energymultilayer/</link>
+				<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/volpini2026energymultilayer/</guid>
+				<description>Nestor Volpini, Vinicius Dias, and Dorgival Guedes. &lt;em&gt;A Multi-Layered Analysis of Energy Consumption in Spark&lt;/em&gt;. Concurrency and Computation: Practice and Experience 38, no. 3 (CCPE&#39;2026). &lt;a href=&#34;https://viniciusvdias.github.io/publications/volpini2026energymultilayer.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1002/cpe.70565&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/carvalho2025vnscsop/</link>
+				<pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/carvalho2025vnscsop/</guid>
+				<description>Diogo Carvalho, Mayron Moreira, Vinícius Dias. &lt;em&gt;An Experimental Study of Variable Neighborhood Search for General-Purpose Subgraph Optimization in Parallel Systems&lt;/em&gt;. XXVI Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD&#39;25). &lt;a href=&#34;https://viniciusvdias.github.io/publications/carvalho2025vnscsop.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.5753/sscad.2025.15847&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/dcc-ufla-graph-mining/fractal/tree/sscad2025&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/ferraz2024dumato/</link>
+				<pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/ferraz2024dumato/</guid>
+				<description>Samuel Ferraz, Vinícius Dias, Carlos H. C. Teixeira, Srinivasan Parthasarathy, George Teodoro, Wagner Meira Jr. (2024). &lt;em&gt;DuMato: An eﬃcient warp-centric subgraph enumeration system for GPU&lt;/em&gt;. Journal of Parallel and Distributed Computing (JPDC&#39;24). &lt;a href=&#34;https://viniciusvdias.github.io/publications/ferraz2024dumato.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1016/j.jpdc.2024.104903&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/samuelbferraz/DuMato&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/volpini2024energiabigdata/</link>
+				<pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/volpini2024energiabigdata/</guid>
+				<description>Nestor D. O. Volpini, Vinicius Dias, Dorgival Guedes. &lt;em&gt;Uma Análise Multicamadas do Consumo de Energia em Cargas Big Data&lt;/em&gt;. XXV Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD&#39;24). &lt;a href=&#34;https://viniciusvdias.github.io/publications/volpini2024energiabigdata.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.5753/sscad.2024.244769&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/dias2023gpmconsolidation/</link>
+				<pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/dias2023gpmconsolidation/</guid>
+				<description>&lt;strong&gt;[best paper nomination]&lt;/strong&gt; Vinicius Dias, Samuel Ferraz, Aditya Vadlamani, Mahdi Erfanian, Carlos H. C. Teixeira, Dorgival Guedes, Wagner Meira Jr., Srinivasan Parthasarathy (2023). &lt;em&gt;Graph Pattern Mining Paradigms: Consolidation and Renewed Bearing&lt;/em&gt;. 2023 IEEE 30th International Conference on High Performance Computing, Data, and Analytics (HiPC&#39;23). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2023gpmconsolidation.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/HiPC58850.2023.00040&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/dccspeed/fractal/tree/hipc2023&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/ferraz2022dumato/</link>
+				<pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/ferraz2022dumato/</guid>
+				<description>Samuel Ferraz, Vinícius Dias, Carlos H. C. Teixeira, George Teodoro, Wagner Meira Jr. (2022). &lt;em&gt;Efficient Strategies for Graph Pattern Mining Algorithms on GPUs&lt;/em&gt;. 2022 IEEE 34th International Symposium on Computer Architecture and High Performance Computing (SBAC-PAD&#39;22). &lt;a href=&#34;https://viniciusvdias.github.io/publications/ferraz2022dumato.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/SBAC-PAD55451.2022.00022&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/samuelbferraz/DuMato&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/dias2019fractal/</link>
+				<pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/dias2019fractal/</guid>
+				<description>Vinicius Dias, Carlos H. C. Teixeira, Dorgival Guedes, Wagner Meira Jr., Srinivasan Parthasarathy (2019). Fractal: A General-Purpose Graph Pattern Mining System. Proceedings of the 2019 International Conference on Management of Data (SIGMOD&#39;19). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2019fractal.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1145/3299869.3319875&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/dccspeed/fractal/tree/sigmod2019&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/dias2018janus/</link>
+				<pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/dias2018janus/</guid>
+				<description>Vinicius Dias, Wagner Meira, Dorgival Guedes (2018). Janus: Diagnostics and reconfiguration of data parallel programs. Journal of Parallel and Distributed Computing. &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2018janus.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1016/j.jpdc.2018.02.030&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/viniciusvdias/janus&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/eslam2017arabesquedemo/</link>
+				<pubDate>Sun, 01 Jan 2017 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/eslam2017arabesquedemo/</guid>
+				<description>Eslam Hussein, Abdurrahman Ghanem, Vinicius Dias, Carlos H.C. Teixeira, Ghadeer AbuOda, Marco Serafini, Georgos Siganos, Gianmarco De Francisci Morales, Ashraf Aboulnaga, Mohammed Zaki (2017). Graph Data Mining with Arabesque. Proceedings of the 2017 ACM International Conference on Management of Data (SIGMOD&#39;17). &lt;a href=&#34;https://viniciusvdias.github.io/publications/eslam2017arabesquedemo.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1145/3035918.3058742&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/qcri/Arabesque&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/dias2016diagnosingperformance/</link>
+				<pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/dias2016diagnosingperformance/</guid>
+				<description>Vinicius Dias, Rubens Moreira, Wagner Meira Jr., Dorgival Guedes (2016). Diagnosing Performance Bottlenecks in Massive Data Parallel Programs. 2016 16th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGrid&#39;16). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2016diagnosingperformance.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/CCGrid.2016.81&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/viniciusvdias/janus&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/dias2016dynamicreconf/</link>
+				<pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/dias2016dynamicreconf/</guid>
+				<description>Vinicius Dias, Wagner Meira, Dorgival Guedes (2016). Dynamic Reconfiguration of Data Parallel Programs. 2016 28th International Symposium on Computer Architecture and High Performance Computing (SBAC-PAD&#39;16). &lt;a href=&#34;https://viniciusvdias.github.io/publications/dias2016dynamicreconf.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/SBAC-PAD.2016.32&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://github.com/viniciusvdias/janus&#34;&gt;&lt;code&gt;code&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/lascasas2016bigdatasecurity/</link>
+				<pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/lascasas2016bigdatasecurity/</guid>
+				<description>P. H. B. Las-Casas, V. S. Dias, W. Meira, D. Guedes (2016). A Big Data Architecture for Security Data and Its Application to Phishing Characterization. 2016 IEEE 2nd International Conference on Big Data Security on Cloud (BigDataSecurity&#39;16). &lt;a href=&#34;https://viniciusvdias.github.io/publications/lascasas2016bigdatasecurity.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/BigDataSecurity-HPSC-IDS.2016.44&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/ribeiro2016preferencequeries/</link>
+				<pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/ribeiro2016preferencequeries/</guid>
+				<description>Marcos Roberto Ribeiro, Fabíola Souza F. Pereira, Vinícius Vitor S. Dias (2016). Efficient Algorithms for Processing Preference Queries. Proceedings of the 31st Annual ACM Symposium on Applied Computing. &lt;a href=&#34;https://viniciusvdias.github.io/publications/ribeiro2016preferencequeries.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1145/2851613.2851659&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/rocha2016watershedng/</link>
+				<pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/rocha2016watershedng/</guid>
+				<description>Rodrigo Rocha, Bruno Hott, Vinícius Dias, Renato Ferreira, Wagner Meira, Dorgival Guedes (2016). Watershed-ng: an extensible distributed stream processing framework. Concurrency and Computation: Practice and Experience. &lt;a href=&#34;https://viniciusvdias.github.io/publications/rocha2016watershedng.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1002/cpe.3779&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://viniciusvdias.github.io/publications/lascasas2014hadoopmail/</link>
+				<pubDate>Wed, 01 Jan 2014 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/publications/lascasas2014hadoopmail/</guid>
+				<description>Pedro H. B. Las-Casas, Vinicius Dias, Renato Ferreira, Wagner Meira Jr., Dorgival Guedes (2014). A Hadoop Extension to Process Mail Folders and its Application to a Spam Dataset. 2014 International Symposium on Computer Architecture and High Performance Computing Workshop. &lt;a href=&#34;https://viniciusvdias.github.io/publications/lascasas2014hadoopmail.pdf&#34;&gt;&lt;code&gt;PDF&lt;/code&gt;&lt;/a&gt; &lt;a href=&#34;https://doi.org/10.1109/SBAC-PADW.2014.25&#34;&gt;&lt;code&gt;DOI&lt;/code&gt;&lt;/a&gt;</description>
+			</item>
+	</channel>
 </rss>

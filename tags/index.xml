@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Tags on Vinícius Dias</title>
-    <link>https://viniciusvdias.github.io/tags/</link>
-    <description>Recent content in Tags on Vinícius Dias</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://viniciusvdias.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Database</title>
-      <link>https://viniciusvdias.github.io/tags/database/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/tags/database/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Java</title>
-      <link>https://viniciusvdias.github.io/tags/java/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://viniciusvdias.github.io/tags/java/</guid>
-      <description></description>
-    </item>
-  </channel>
+	<channel>
+		<title>Tags on Vinícius Dias</title>
+		<link>https://viniciusvdias.github.io/tags/</link>
+		<description>Recent content in Tags on Vinícius Dias</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://viniciusvdias.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Database</title>
+				<link>https://viniciusvdias.github.io/tags/database/</link>
+				<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/tags/database/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Java</title>
+				<link>https://viniciusvdias.github.io/tags/java/</link>
+				<pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>https://viniciusvdias.github.io/tags/java/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>
