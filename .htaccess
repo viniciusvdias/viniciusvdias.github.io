@@ -1,0 +1,5 @@
+# Disable directory listing: directories without an index page (e.g. assets/,
+# fonts/, js/) would otherwise be listed by the web server.
+#
+# The file is inert on GitHub Pages, which does not serve .htaccess files.
+Options -Indexes
